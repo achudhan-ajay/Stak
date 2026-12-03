@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Stak",
+    "slug": "stak-gallery-vault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090A0F",
+    "scheme": "stak",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stak.galleryvault",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Stak needs access to your photo library to stack, preview, clean, and vault your media.",
+        "NSPhotoLibraryAddUsageDescription": "Stak saves restored and received media back to your library.",
+        "NSFaceIDUsageDescription": "Unlock your private Stak Vault with Face ID."
+      }
+    },
+    "android": {
+      "package": "com.stak.galleryvault",
+      "adaptiveIcon": {
+        "backgroundColor": "#090A0F"
+      },
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Stak to access your photos and videos for stacking and swipe cleaning.",
+          "savePhotosPermission": "Allow Stak to save received photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Stak to unlock your private Vault."
+        }
+      ]
+    ]
+  }
+}
