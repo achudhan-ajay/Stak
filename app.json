@@ -18,9 +18,6 @@
     },
     "android": {
       "package": "com.stak.galleryvault",
-      "adaptiveIcon": {
-        "backgroundColor": "#090A0F"
-      },
       "permissions": [
         "READ_EXTERNAL_STORAGE",
         "WRITE_EXTERNAL_STORAGE",
