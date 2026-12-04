@@ -23,7 +23,6 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-          cache: 'gradle'
 
       - name: Install dependencies
         run: npm install --legacy-peer-deps
@@ -39,7 +38,7 @@ jobs:
 
       - name: Build Android Release APK
         working-directory: ./android
-        run: ./gradlew assembleRelease
+        run: ./gradlew assembleRelease --no-daemon
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
